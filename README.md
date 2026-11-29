@@ -37,7 +37,7 @@ Search Entries: Type keywords into the search box at the top, and the list will 
 Recopy: Double‑click or single‑click an entry (depending on your settings) – the content is written back to the system clipboard, and you can paste it (⌘V) in any application.
 
 
-## 许可 / License
+许可 / License
 
 Copyright (c) 2026 Zhou Jie。非商业用途免费使用，其他使用须事先取得 Zhou Jie 的书面授权；企业内部商业业务使用也须授权。联系：[3504264104@qq.com](mailto:3504264104@qq.com)。
 

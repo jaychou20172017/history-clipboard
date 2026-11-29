@@ -10,7 +10,7 @@ Launch the app and click its menu-bar icon to open history. Entries are shown ne
 The documented target is macOS 14 Sonoma or later and Swift 5.9+. Open `ClipboardHistory.xcodeproj` in Xcode. The implementation uses Apple frameworks with no third-party dependencies. Data is stored in `~/Library/Application Support/ClipboardHistory/` as JSON metadata and image files. Clipboard history may contain sensitive information; protect access to that local data.
 
 See [English documentation](docs/en/index.md) for requirements, technical architecture, design and staged verification. The Chinese historical execution checklist and developer log remain available as records; they are not new test results. Documentation is bilingual; application UI localization is outside this update.
-## 许可 / License
+许可 / License
 
 Copyright (c) 2026 Zhou Jie。非商业用途免费使用，其他使用须事先取得 Zhou Jie 的书面授权；企业内部商业业务使用也须授权。联系：[3504264104@qq.com](mailto:3504264104@qq.com)。
 
