@@ -12,9 +12,9 @@ The documented target is macOS 14 Sonoma or later and Swift 5.9+. Open `Clipboar
 See [English documentation](docs/en/index.md) for requirements, technical architecture, design and staged verification. The Chinese historical execution checklist and developer log remain available as records; they are not new test results. Documentation is bilingual; application UI localization is outside this update.
 ## 许可 / License
 
-Copyright (c) 2026 Zhou Jie。非商业用途及企业内部使用免费；对外销售、收费服务、商业产品集成及商业托管等须事先取得书面授权。联系：[3504264104@qq.com](mailto:3504264104@qq.com)。
+Copyright (c) 2026 Zhou Jie。非商业用途免费使用，其他使用须事先取得 Zhou Jie 的书面授权；企业内部商业业务使用也须授权。联系：[3504264104@qq.com](mailto:3504264104@qq.com)。
 
-Noncommercial and internal business use are free. External sales, paid services, commercial product integration and commercial hosting require prior written authorization from Zhou Jie.
+Free for noncommercial use; all other use requires prior written authorization from Zhou Jie, including internal commercial business use.
 
 完整条款 / Full terms: [LICENSE](LICENSE). [English translation](LICENSE.en.md)（中文准据 / Chinese governs）. [商业授权 / Commercial licensing](COMMERCIAL-LICENSE.md).
 
